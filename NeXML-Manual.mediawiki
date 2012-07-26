@@ -112,8 +112,8 @@ TreeBASE (Piel, W., Chan, L., et al. 2009) generates NeXML output as an option a
 |- valign="top"
 | rowspan="1" | '''BioRuby'''
 |Ruby
-|https://github.com/rvosa/bio-nexml
-|documentation: https://www.nescent.org/wg_phyloinformatics/NeXML_and_RDF_API_for_BioRuby
+|https://github.com/nexml/bio-nexml
+|documentation: http://nexml.github.com/bio-nexml/
 |- valign="top"
 | rowspan="1" | '''DendroPy'''
 |Python
