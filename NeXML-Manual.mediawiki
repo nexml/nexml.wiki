@@ -2,11 +2,11 @@
 
 = About this manual =
 
-This manual is intended to complement [[https://github.com/nexml/nexml/wiki/NeXML-Manual#ref_nexml|Vos, et al.]], which presents the design of NeXML in the context of ongoing challenges in data interoperability in comparative analysis. By contrast, this manual provides technical information and practical guidance to users, including scientific end-users and scientific software developers.
+This manual is intended to complement [[NeXML-Manual#wiki-References|Vos, et al.]] (<a href="http://www.ncbi.nlm.nih.gov/pubmed/22357728?dopt=Abstract>PubMed link</a>), which presents the design of NeXML in the context of ongoing challenges in data interoperability in comparative analysis. By contrast, this manual provides technical information and practical guidance to users, including scientific end-users and scientific software developers.
 
-The current version of this manual is available via the NeXML web site, as indicated in the [[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources section]] below.  
+The current version of this manual is available via the NeXML web site, as indicated in the [[NeXML-Manual#wiki-Guide_to_Resources|resources section]] below.  
 
-We welcome comments, especially from readers who have tried to use NeXML or who have found bugs in the examples given here.  Comments and suggestions should be directed to the nexml-discuss mailing list or to an appropriate tracker (see [[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources section]] below).
+We welcome comments, especially from readers who have tried to use NeXML or who have found bugs in the examples given here.  Comments and suggestions should be directed to the nexml-discuss mailing list or to an appropriate tracker (see [[NeXML-Manual#wiki-Guide_to_Resources|resources section]] below).
 
 = Guide to Resources =
 <span id="resources"><!-- for easy linking to resources section -->
@@ -163,11 +163,11 @@ Below we provide guidance both to a) users who wish to use interactive tools wit
 <span id="setup_no_coding">
 == Setting yourself up to use NeXML without any programming ==
 
-Users who are not able to use a programming library described in [[https://github.com/nexml/nexml/wiki/NeXML-Manual#ref_nexml|Vos, et al.]] may use existing tools to create and manipulate NeXML files. 
+Users who are not able to use a programming library described in [http://www.ncbi.nlm.nih.gov/pubmed/22357728?dopt=Abstract Vos, et al., 2012] may use existing tools to create and manipulate NeXML files. 
 
 In the sections below, directions for using NeXML without programming are given first (followed by directions for scripting).  To follow the directions in any given case, the user must have access to one or more of the following tools (full capacity to utilize NeXML without programming, install them all): 
 
-* access to a local installation of  '''Mesquite''', an extensible software workbench for comparative evolutionary analysis that provides a graphical user interface and a variety of tools.  If the mesquite-nexml package (below) is installed, Mesquite can read, write, and display NeXML.  For more information, including downloading and installation instructions, see the Mesquite web site ([[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources section]], above). 
+* access to a local installation of  '''Mesquite''', an extensible software workbench for comparative evolutionary analysis that provides a graphical user interface and a variety of tools.  If the mesquite-nexml package (below) is installed, Mesquite can read, write, and display NeXML.  For more information, including downloading and installation instructions, see the Mesquite web site ([[NeXML-Manual#wiki-Guide_to_Resources|resources section]], above). 
 * installation of the '''mesquite-nexml''' package, an extension for Mesquite.  At the time of this writing, NeXML support is not part of the standard Mesquite installation.  You have to install it yourself as follows
 *# download mesquite-nexml.zip from the "downloads" section of the NeXML web site
 *# unpack the zip archive to find two folders: "org" and "mesquite"
@@ -175,8 +175,8 @@ In the sections below, directions for using NeXML without programming are given 
 *#* move the "nexml" folder in "org" into Mesquite_Folder/org
 *#* move the "nexml" folder in "mesquite" into Mesquite_Folder/mesquite
 *# restart Mesquite
-* (optionally) access to an installation of '''mx''' ([[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources]]), a data management system for systematics with a web-based front-end and an SQL back end.  Installation requires a knowledge administrator, but mx may have certain advantages (see [[https://github.com/nexml/nexml/wiki/NeXML-Manual#Getting other character data into NeXML]]). 
-* web access to '''the NeXML project web site''' ([[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources]]) provides a limited set of online tools, including format validation and conversion from Newick (or eNewick or NHX) to NeXML.
+* (optionally) access to an installation of '''mx''' ([[NeXML-Manual#wiki-Guide-to-Resources|resources section]]), a data management system for systematics with a web-based front-end and an SQL back end.  Installation requires a knowledge administrator, but mx may have certain advantages (see [NeXML-Manual#wiki-Getting-other-character-data-into-NeXML]). 
+* web access to '''the NeXML project web site''' ([[NeXML-Manual#wiki-Guide-to-Resources|resources section]]) provides a limited set of online tools, including format validation and conversion from Newick (or eNewick or NHX) to NeXML.
 * web access to a '''format translation server''' may be needed for some operations.  Most are front ends to Don Gilbert's venerable "ReadSeq" program. Some translation servers active at the time of this writing are:
 ** ReadSeq at EBI: [http://www.ebi.ac.uk/cgi-bin/readseq.cgi http://www.ebi.ac.uk/cgi-bin/readseq.cgi]
 ** ReadSeq at CIT (NIH): [http://www-bimas.cit.nih.gov/molbio/readseq/ http://www-bimas.cit.nih.gov/molbio/readseq/]
@@ -186,7 +186,7 @@ In the sections below, directions for using NeXML without programming are given 
 
 == Setting yourself up to do simple programming with NeXML ==
 
-Below we give examples in Perl and Python. However, NeXML APIs are available in Java, C and other programming languages, as described by [[https://github.com/nexml/nexml/wiki/NeXML-Manual#ref_nexml|Vos, et al.]]  The examples given below generally are simple.  For more complex problems, please consult the programming manuals for the various libraries.
+Below we give examples in Perl and Python. However, NeXML APIs are available in Java, C and other programming languages, as described by [http://www.ncbi.nlm.nih.gov/pubmed/22357728?dopt=Abstract Vos, et al., 2012].  The examples given below generally are simple.  For more complex problems, please consult the programming manuals for the various libraries.
 
 === Setting up Perl language tools ===
 Bio::Phylo, a programming library in Perl, available from CPAN, may be installed using the following command:
@@ -194,15 +194,15 @@ Bio::Phylo, a programming library in Perl, available from CPAN, may be installed
 BioPerl, a programming library in Perl, available from CPAN, may be installed using the following command:
  sudo perl -MCPAN -e 'install Bundle::Bio'
 
-For more information on these packages, see the [[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources section]] above.  BioPerl installation can be a major hurdle.  Developers who have not used it before are advised to have patience or to find help from someone more experienced. 
+For more information on these packages, see the [[NeXML-Manual#wiki-Guide-to-Resources|resources section]] above.  BioPerl installation can be a major hurdle.  Developers who have not used it before are advised to have patience or to find help from someone more experienced. 
 
 === Setting up Python language tools ===
 
-If you have Python installed, DendroPy (see the [[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources section]] above) may be installed using pip with the command
+If you have Python installed, DendroPy (see the [[NeXML-Manual#wiki-Guide-to-Resources|resources section]] above) may be installed using pip with the command
  sudo pip install dendropy
 or using setuptools with the command
  sudo easy_install -U dendropy
-The DendroPy package has extensive, well written online documentation, with examples (see the [[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources section]], above).
+The DendroPy package has extensive, well written online documentation, with examples (see the [[NeXML-Manual#wiki-Guide-to-Resources|resources section]], above).
 
 == Getting phylogeny data into NeXML ==
 
@@ -210,7 +210,7 @@ Users may wish to generate a NeXML representation of phylogenetic data encoded i
 
 === Converting a Newick tree to NeXML ===
 
-To convert a Newick tree to NeXML without programming, begin by pointing your web browser to the NeXML home page (see the [[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources section]]):
+To convert a Newick tree to NeXML without programming, begin by pointing your web browser to the NeXML home page (see the [[NeXML-Manual#wiki-Guide-to-Resources|resources section]]):
 # on the NeXML home page, use the pull-down to select newick-->nexml
 # click "browse" to locate the Newick file on your computer
 # press "submit" to upload the file and translate its contents
@@ -230,7 +230,7 @@ The analogous Python code will read the Newick tree in "data.nwk" and write out 
 
 === Converting a NEXUS file to NeXML ===
 
-To convert a NEXUS file to NeXML without programming, begin by pointing your web browser to the NeXML home page (see the [[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources section]]):
+To convert a NEXUS file to NeXML without programming, begin by pointing your web browser to the NeXML home page (see the [[NeXML-Manual#wiki-Guide-to-Resources|resources section]]):
 # on the NeXML home page, use the pull-down to select nexus-->nexml
 # click "browse" to locate the NEXUS file on your computer
 # press "submit" to upload the file and translate its contents
@@ -320,8 +320,8 @@ Using BioPerl and Bio::Phylo, it can be done as follows:
 
 == Getting aligned sequence data into NeXML ==
 
-Aligned sequence data in various formats can be converted into NeXML format without any programming, via a format translation server (see the [[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources section]]).  Typically these servers support all commonly used multi-sequence formats: FASTA, Phylip, ClustalW ("aln"), GenBank, NEXUS, GCG, MSF, NBRF (PIR), and others.  
-# convert the input file to NEXUS using a format translation server (see the [[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources section]]). 
+Aligned sequence data in various formats can be converted into NeXML format without any programming, via a format translation server (see the [[NeXML-Manual#wiki-Guide-to-Resources|resources section]]).  Typically these servers support all commonly used multi-sequence formats: FASTA, Phylip, ClustalW ("aln"), GenBank, NEXUS, GCG, MSF, NBRF (PIR), and others.  
+# convert the input file to NEXUS using a format translation server (see the [[NeXML-Manual#wiki-Guide-to-Resources|resources section]]). 
 # convert the NEXUS file to NeXML (just as we did before for converting a tree):
 ## on the NeXML home page, use the pull-down to select nexus-->nexml
 ## click "browse" to locate the NEXUS file on your computer
@@ -332,7 +332,7 @@ For batch processing, alignments may be converted to NeXML using Python or Perl.
  import dendropy
  data = dendropy.DataSet.get_from_path("data.nex", "nexus")
  data.write_to_path("data.xml", "nexml")
-converts data in "data.nex" (NEXUS) to a NeXML file called "data.xml". The second argument to '''DataSet.get_from_path''' is the format, which can be "nexus", "phylip", "nexml" or "fasta" (or "newick" for trees).  The DendroPy tutorial (see the [[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources section]]) provides explanation. 
+converts data in "data.nex" (NEXUS) to a NeXML file called "data.xml". The second argument to '''DataSet.get_from_path''' is the format, which can be "nexus", "phylip", "nexml" or "fasta" (or "newick" for trees).  The DendroPy tutorial (see the [[NeXML-Manual#wiki-Guide-to-Resources|resources section]]) provides explanation. 
 
 Using BioPerl and Bio::Phylo allows a greater range of input formats.  BioPerl accepts the following multiple sequence formats as input: 
 * '''fasta''': FASTA format
@@ -372,7 +372,7 @@ will convert the contents of '''&lt;filename&gt;''' from '''&lt;format&gt;''' (s
 
 == Getting other character data into NeXML ==
 
-Systematists and evolutionary biologists frequently use evolutionary models to analyze data other than molecular sequence characters.  Such data typically are stored in NEXUS files or in other files supported by Mesquite.  If the file is already in NEXUS format, then it can be converted to NeXML using the format converter accessible via the NeXML home page (the [[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources section]]).  
+Systematists and evolutionary biologists frequently use evolutionary models to analyze data other than molecular sequence characters.  Such data typically are stored in NEXUS files or in other files supported by Mesquite.  If the file is already in NEXUS format, then it can be converted to NeXML using the format converter accessible via the NeXML home page (the [[NeXML-Manual#wiki-Guide-to-Resources|resources section]]).  
 
 If the file is in another format, note that Mesquite supports TNT, Hennig86, and Pagel formats, as well as tab-delimited data. If you have the NeXML compatibility package installed in Mesquite, then simply: 
 # load the file into Mesquite, then write out its contents as NeXML
@@ -388,13 +388,13 @@ If you do not have the NeXML compatibility package installed in Mesquite, then:
 ## press "submit" to upload the file and translate its contents
 ## save the resulting NeXML file
 
-Note that '''mx''' (see [[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|Resources]]) also will write out NeXML.  '''mx''' may have an advantage over Mesquite to allow multi-user teams of systematists to "manage morphological matrices, specimen and sequence data, references, taxonomic descriptions, bifurcating and multi-entry keys, biological associations, images, collecting events, taxonomic hierarchies, ontologies and more."
+Note that '''mx''' (see [[NeXML-Manual#wiki-Guide-to-Resources|resources section]]) also will write out NeXML.  '''mx''' may have an advantage over Mesquite to allow multi-user teams of systematists to "manage morphological matrices, specimen and sequence data, references, taxonomic descriptions, bifurcating and multi-entry keys, biological associations, images, collecting events, taxonomic hierarchies, ontologies and more."
 
 == Combining Phylogeny and Alignment (or other Character Data) ==
 
 A common problem is to combine a tree from one file with a character matrix or alignment from another file.  This is an important step because it links the tree with rows in the data matrix.  
 
-To do this without any programming, use Mesquite.  See the Mesquite manual ([[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources section]]) for details.  
+To do this without any programming, use Mesquite.  See the Mesquite manual ([[NeXML-Manual#wiki-Guide-to-Resources|resources section]]) for details.  
 
 To aggregate data from across multiple files using DendroPy, enforcing a single taxon domain: <br />
  import dendropy
@@ -436,9 +436,8 @@ Bio::Phylo allows for a more generalized process of merging the set of OTUs in t
 
 == Validating a NeXML file ==
 
-To determine whether a file conforms to the NeXML schema, use the web server accessible via the NeXML home page ([[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources section]]). 
-
-Alternatively, to validate many files at once, you may wish to implement your own validator.  This requires an XML processor library with validation methods, which are readily available (e.g., PHP DomDocument->schemaValidate or Java schema.validator.validate), and the NeXML schema, which is available for download from the NeXML web site ([[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|resources section]]).
+To determine whether a file conforms to the NeXML schema, use the web server accessible via the NeXML home page ([[NeXML-Manual#wiki-Guide-to-Resources|resources section]]
+Alternatively, to validate many files at once, you may wish to implement your own validator.  This requires an XML processor library with validation methods, which are readily available (e.g., PHP DomDocument->schemaValidate or Java schema.validator.validate), and the NeXML schema, which is available for download from the NeXML web site ([[NeXML-Manual#wiki-Guide-to-Resources|resources section]]).
 
 == Visualizing Data in NeXML files ==
 
@@ -519,7 +518,7 @@ For example, a tree might be annotated like this:
 
 While NeXML supports the representation of metadata, generalized tools and libraries for this task do not exist at present.  
 
-Developers interested in working with metadata are encouraged to join the NeXML mailing list (see [[https://github.com/nexml/nexml/wiki/NeXML-Manual#resources|Resources]]).
+Developers interested in working with metadata are encouraged to join the NeXML mailing list (see [[NeXML-Manual#wiki-Guide-to-Resources|resources section]]).
 
 == Extracting metadata from NeXML into RDF ==
 
@@ -527,7 +526,7 @@ The W3C RDFa Distiller ([http://www.w3.org/2007/08/pyRdfa/ http://www.w3.org/200
 
 = Programmer's guide to NeXML elements =
 
-The following subsections describe the element structures seen in NeXML instance documents. How NeXML elements relate to each other, either by nesting or by id references, is also visualized in simplified form in Figure 2 of [[https://github.com/nexml/nexml/wiki/NeXML-Manual#ref_nexml|Vos, et al.]] Note that neither of these descriptions is normative: NeXML is formally described by its schema.
+The following subsections describe the element structures seen in NeXML instance documents. How NeXML elements relate to each other, either by nesting or by id references, is also visualized in simplified form in Figure 2 of [http://www.ncbi.nlm.nih.gov/pubmed/22357728?dopt=Abstract Vos, et al., 2012]. Note that neither of these descriptions is normative: NeXML is formally described by its schema.
 
 == The root element: nexml ==
 
@@ -772,9 +771,9 @@ NEXUS files can define sets of various things. In NeXML this is implemented usin
 
 Developers of software projects seeking to support the NeXML format are encouraged they first explore the processing libraries discussed in the previous section. If none of those libraries meet the requirements of the project, several recommendations can be made.
 
-Firstly, the developers of the Phenex project ([[https://github.com/nexml/nexml/wiki/NeXML-Manual#ref_phenex|Balhoff, J., Dahdul, W., et al. 2010]]) have found the "XML beans" approach useful. In this approach, off-the-shelf tools are used to generate code that processes NeXML documents based on the schema specification. Such tools are very advanced for the Java programming language. Code generators for C exist also, but experimentation with one of them ([http://www.codesynthesis.com/products/xsd/ http://www.codesynthesis.com/ products/xsd/]) proved to be somewhat problematic: certain XML schema constructs (e.g. cycles in inclusions of multiple schema files, which the standard allows) are not supported very well.
+Firstly, the developers of the Phenex project ([[NeXML-Manual#wiki-References|Balhoff, J., Dahdul, W., et al. 2010]]) have found the "XML beans" approach useful. In this approach, off-the-shelf tools are used to generate code that processes NeXML documents based on the schema specification. Such tools are very advanced for the Java programming language. Code generators for C exist also, but experimentation with one of them ([http://www.codesynthesis.com/products/xsd/ http://www.codesynthesis.com/ products/xsd/]) proved to be somewhat problematic: certain XML schema constructs (e.g. cycles in inclusions of multiple schema files, which the standard allows) are not supported very well.
 
-Secondly, if the decision is made to develop a NeXML processing library "from scratch", it is strongly recommended that this processing library is built on top of an off-the-shelf XML parsing library, which will deal with low-level issues such as character encodings, line break formats and XML comments automatically. Free, open source XML parsing libraries exist for all commonly used programming languages. These libraries generally implement at least one of the two popular, standardized application programming interfaces: stream-based (SAX) or based on the document object model (DOM). The SAX model presents the contents of an XML file as a stream of elements and attributes through which a "cursor" moves. This model is memory-efficient, as the library never stores the entire document in memory. A downside is that backtracking in the stream is impossible (although NeXML is designed such that the need for this is minimized), and so this requires careful design of the processing library to keep track of the current context of the cursor. The DOM model presents the contents of an XML file as a tree of parent and child nodes that can be traversed in all directions. This is easier to work with, but requires more memory. It is possible that some NeXML documents are too large to be processed this way, although preliminary experiments with a NeXML version of the full Tree of Life ([[https://github.com/nexml/nexml/wiki/NeXML-Manual#ref_tolweb|Maddison, D., Schulz, K.-S., et al. 2007]]) web project's XML output showed that this could be processed with a DOM parser in the Perl programming language (which is not an especially memory-efficient language).
+Secondly, if the decision is made to develop a NeXML processing library "from scratch", it is strongly recommended that this processing library is built on top of an off-the-shelf XML parsing library, which will deal with low-level issues such as character encodings, line break formats and XML comments automatically. Free, open source XML parsing libraries exist for all commonly used programming languages. These libraries generally implement at least one of the two popular, standardized application programming interfaces: stream-based (SAX) or based on the document object model (DOM). The SAX model presents the contents of an XML file as a stream of elements and attributes through which a "cursor" moves. This model is memory-efficient, as the library never stores the entire document in memory. A downside is that backtracking in the stream is impossible (although NeXML is designed such that the need for this is minimized), and so this requires careful design of the processing library to keep track of the current context of the cursor. The DOM model presents the contents of an XML file as a tree of parent and child nodes that can be traversed in all directions. This is easier to work with, but requires more memory. It is possible that some NeXML documents are too large to be processed this way, although preliminary experiments with a NeXML version of the full Tree of Life ([[NeXML-Manual#wiki-References|Maddison, D., Schulz, K.-S., et al. 2007]]) web project's XML output showed that this could be processed with a DOM parser in the Perl programming language (which is not an especially memory-efficient language).
 
 A third recommendation is that class hierarchies for NeXML libraries are best designed such that they mirror the complex type hierarchy in the NeXML schema fairly closely, at least initially. Using the idioms for abstraction in the chosen implementation language, the resulting class hierarchy can subsequently be made more concise while maintaining fidelity with the standard. For example, the development of an abstract "factory" that generates phylogenetic data objects based on the encountered elements in an instance document can greatly reduce code size in some implementation languages. Another pattern that proved useful in simplifying the logic in a number of processing libraries is the development of a lookup table such that phylogenetic data objects can be found quickly based on their identifiers in instance documents so that references to these objects can be resolved without backtracking in the document structure.
 
