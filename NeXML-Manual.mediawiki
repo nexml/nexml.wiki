@@ -4,7 +4,7 @@
 
 This manual is intended to complement [[#ref_nexml|Vos, et al.]], which presents the design of NeXML in the context of ongoing challenges in data interoperability in comparative analysis. By contrast, this manual provides technical information and practical guidance to users, including scientific end-users and scientific software developers.
 
-The current version of this manual is available via the NeXML web site, as indicated in [[#resources|resources section]] below.  
+The current version of this manual is available via the NeXML web site, as indicated in the [[#resources|resources section]] below.  
 
 We welcome comments, especially from readers who have tried to use NeXML or who have found bugs in the examples given here.  Comments and suggestions should be directed to the nexml-discuss mailing list or to an appropriate tracker (see [[#resources|resources section]] below).
 
@@ -18,6 +18,9 @@ Various resources relating to NeXML are available online. Please note that URLs 
 |- valign="top"
 |colspan="1" | '''Resource'''
 |'''Location'''
+|- valign="top"
+| publication
+| [http://www.ncbi.nlm.nih.gov/pubmed/22357728?dopt=Abstract Vos, et al., 2012 (PubMed link)] 
 |- valign="top"
 | information
 | via http://www.nexml.org
@@ -800,5 +803,5 @@ Than C, Ruths D, Nakhleh L. 2008. PhyloNet: a software package for analyzing and
 </span>
 
 <span id="ref_nexml">
-Vos, RA, Balhoff, JP, Caravas, JA, Holder, MT, Lapp, H, Midford, PE, Priyam, A, Stoltzfus, A, Sukumaran, J, Xia, X, NeXML: a bad-ass, yet ''nurturing'' XML format for phylogenetic data and metadata, ''in preparation''. 
+<a href="http://www.ncbi.nlm.nih.gov/pubmed/22357728?dopt=Abstract>Vos, RA, Balhoff, JP, Caravas, JA, Holder, MT, Lapp, H, Midford, PE, Priyam, A, Sukumaran, J, Xia, X, and Stoltzfus, A, 2012. NeXML: rich, extensible, and verifiable representation of comparative data and metadata. Syst Biol. 2012 Jul;61(4):675-89. Epub 2012 Feb 22</a>. 
 </span>
