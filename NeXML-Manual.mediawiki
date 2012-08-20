@@ -4,7 +4,7 @@
 
 This manual is intended to complement [[#ref_nexml|Vos, et al.]], which presents the design of NeXML in the context of ongoing challenges in data interoperability in comparative analysis. By contrast, this manual provides technical information and practical guidance to users, including scientific end-users and scientific software developers.
 
-The current version of this manual is available via the NeXML web site, as indicated in [[#resources|resources section]] below.  For a printable version, go to [https://sourceforge.net/apps/mediawiki/nexml/index.php?title=Manual&printable=yes https://sourceforge.net/apps/mediawiki/nexml/index.php?title=Manual&printable=yes].
+The current version of this manual is available via the NeXML web site, as indicated in [[#resources|resources section]] below.  
 
 We welcome comments, especially from readers who have tried to use NeXML or who have found bugs in the examples given here.  Comments and suggestions should be directed to the nexml-discuss mailing list or to an appropriate tracker (see [[#resources|resources section]] below).
 
@@ -35,7 +35,7 @@ via http://www.nexml.org
 [https://lists.sourceforge.net/lists/listinfo/nexml-discuss https://lists.sourceforge.net/ lists/listinfo/nexml-discuss]
 |- valign="top"
 | manual 
-| [http://www.nexml.org/manual http://www.nexml.org/manual]
+| via http://www.nexml.org 
 |- valign="top"
 |  schema 
 | via http://www.nexml.org
