@@ -482,7 +482,7 @@ Fundamental data objects in NeXML can be annotated using RDFa (Adida, B., Birbec
 
 For example, a tree might be annotated like this:
 
- <!-- nested inside /nexml/trees, preceded by an otus element -->
+&lt;!-- nested inside /nexml/trees, preceded by an otus element --&gt;
  <tree  id="foo1" about="foo1" xmlns:eg="http:// example.org/terms#" xmlns:foo="http://foo.org" >
    <meta
       &lt;!-- object value is an atomic literal string "My Literal Value" --&gt;
