@@ -16,7 +16,7 @@ Various resources relating to NeXML are available online. Please note that URLs 
 
 {| width="568" border="2"
 |- valign="top"
-|colspan="1" | '''Resource'''
+| '''Resource'''
 |'''Location'''
 |- valign="top"
 | publication
@@ -47,26 +47,23 @@ via http://www.nexml.org
 == Applications that support NeXML for input or output ==
 {| width="568" border="2"
 |- valign="top"
-|colspan="1" | '''Application'''
+| '''Application'''
 |'''Location/Download'''
 |'''Related'''
 |- valign="top"
-| rowspan="1" | '''DAMBE'''
+| '''DAMBE'''
 |http://dambe.bio.uottawa.ca/dambe.asp
 |
 |- valign="top"
-|rowspan="3" | '''Mesquite'''
-|rowspan="3" | http://mesquiteproject.org
-|- valign=top
-|nexml support package: http://nexml.org/nexml/downloads/mesquite-nexml.zip
+| '''Mesquite'''
+| http://mesquiteproject.org
+| nexml support package: http://nexml.org/nexml/downloads/mesquite-nexml.zip mailing list: http://mesquiteproject.org/mailman/listinfo/mesquitelist
 |- valign="top"
-|rowspan="1" |mailing list: http://mesquiteproject.org/mailman/listinfo/mesquitelist
-|- valign="top"
-| rowspan="1" | '''mx'''
+| '''mx'''
 |http://mx.phenomix.org
 |
 |- valign="top"
-| rowspan="1" | '''Phenex'''
+| '''Phenex'''
 |https://www.phenoscape.org/wiki/Phenex
 |
 |-valign="top" 
@@ -86,7 +83,7 @@ When NeXML support is added to '''NCL''' (see libraries, below), applications su
 == Databases and Repositories that support NeXML ==
 {| width="568" border="2"
 |- valign="top"
-|colspan="1" | '''Database'''
+| '''Database'''
 |'''Location'''
 |- valign="top"
 |'''TreeBASE'''
@@ -98,32 +95,32 @@ TreeBASE (Piel, W., Chan, L., et al. 2009) generates NeXML output as an option a
 == Programming Libraries (APIs) for NeXML ==
 {| width="568" border="2"
 |- valign="top"
-|colspan="1" | '''Library'''
+| '''Library'''
 |'''Language'''
 |'''Download'''
 |'''Related'''
 |- valign="top"
-| rowspan="1" | '''Bio::Phylo'''
+| '''Bio::Phylo'''
 |Perl
 |http://search.cpan.org/dist/Bio-Phylo/
 |
 |- valign="top"
-| rowspan="1" | '''BioPerl'''
+| '''BioPerl'''
 |Perl
 |http://www.bioperl.org/
 |Nexml how-to: http://www.bioperl.org/wiki/HOWTO:Nexml
 |- valign="top"
-| rowspan="1" | '''BioRuby'''
+| '''BioRuby'''
 |Ruby
 |https://github.com/nexml/bio-nexml
 |documentation: http://nexml.github.com/bio-nexml/
 |- valign="top"
-| rowspan="1" | '''DendroPy'''
+| '''DendroPy'''
 |Python
 |http://packages.python.org/DendroPy/
 |
 |- valign="top"
-| rowspan="1" | '''NeXML Java Library'''
+| '''NeXML Java Library'''
 |Java
 |http://www.nexml.org/nexml/java/
 |
