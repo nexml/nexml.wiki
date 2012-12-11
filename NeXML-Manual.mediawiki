@@ -233,9 +233,9 @@ To convert a NEXUS file to NeXML without programming, begin by pointing your web
 # press "submit" to upload the file and translate its contents
 # save the resulting NeXML file
 
-Alternatively, this same web service can be accessed using cURL from the command line, where <filename> is a file to upload and convert:
+Alternatively, this same web service can be accessed using cURL from the command line, where filename is a file to upload and convert:
 
- curl -F file=@<filename> http://nexml.org/nexml/nex2xml
+ curl -F file=@filename http://nexml.org/nexml/nex2xml
 
 The following Perl code, which uses the Bio::Phylo package, will convert a NEXUS file to a NeXML string: <br />
  use Bio::Phylo::IO 'parse';
