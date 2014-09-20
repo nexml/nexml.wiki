@@ -57,7 +57,7 @@ via http://www.nexml.org
 |- valign="top"
 | '''Mesquite'''
 | http://mesquiteproject.org
-| nexml support package: http://nexml.org/nexml/downloads/mesquite-nexml.zip mailing list: http://mesquiteproject.org/mailman/listinfo/mesquitelist
+| nexml support package: http://nexml.github.io/downloads/mesquite-nexml.zip mailing list: http://mesquiteproject.org/mailman/listinfo/mesquitelist
 |- valign="top"
 | '''mx'''
 |http://mx.phenomix.org
