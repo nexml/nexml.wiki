@@ -346,8 +346,8 @@ Using BioPerl and Bio::Phylo allows a greater range of input formats.  BioPerl a
 * '''phylip''': Felsenstein's PHYLIP format
 
 The input file in one of the above formats can be converted to NeXML using the code below as a script.  If the script is called 'align2nexml.pl' then the command
- align2nexml.pl <filename> <format>
-will convert the contents of '''<filename>''' from '''<format>''' (see list above) to nexml. 
+ align2nexml.pl &lt;filename&gt; &lt;format&gt;
+will convert the contents of '''&lt;filename&gt;''' from '''&lt;format&gt;''' (see list above) to nexml. 
 
  #!/usr/bin/perl -w
  
@@ -479,25 +479,25 @@ Fundamental data objects in NeXML can be annotated using RDFa (Adida, B., Birbec
 
 For example, a tree might be annotated like this:
 
- <!-- nested inside /nexml/trees, preceded by an otus element -->
+ &lt;!-- nested inside /nexml/trees, preceded by an otus element --&gt;
  <tree  id="foo1" about="foo1" xmlns:eg="http:// example.org/terms#" xmlns:foo="http://foo.org" >
    <meta
-      <!-- object value is an atomic literal string "My Literal Value" -->
+      &lt;!-- object value is an atomic literal string "My Literal Value" --&gt;
       property="eg: hasLiteralTerm"
       xsi:type="nex: LiteralMeta"
       datatype="xsd:string">My Literal value</meta>
    <meta
-      <!-- object value is an XML literal foo:bar -->
+      &lt;!-- object value is an XML literal foo:bar --&gt;
       property="eg: hasLiteralXml"
       xsi:type="nex: LiteralMeta"
       datatype="rdf:Literal">< foo:bar/></meta>
    <meta
-      <!-- object value is a remote resource at http://example.org -->
+      &lt;!-- object value is a remote resource at http://example.org --&gt;
       rel="eg:hasReference"
       href="http://example.org "
       xsi:type="nex: ResourceMeta"/>
    <meta
-      <!-- object value is a recursively nested annotation -->
+      &lt;!-- object value is a recursively nested annotation --&gt;
       rel="eg: hasNestedAnnotations"
       xsi:type="nex: ResourceMeta"
       id="meta1"
@@ -508,7 +508,7 @@ For example, a tree might be annotated like this:
          datatype="xsd:string">My Nested Literal Value
       </meta>
    </meta>
- <!-- other contents, i.e. nodes and edges, go here -->
+ &lt;!-- other contents, i.e. nodes and edges, go here --&gt;
  </tree>
 
 == Adding metadata to data stored in NeXML ==
@@ -551,7 +551,7 @@ Lastly, to associate the instance document with the NeXML schema, it requires an
     xmlns="http://www.nexml.org/2009"
     xsi:schemaLocation="http://www.nexml.org/2009 http://www.nexml.org/2009/nexml.xsd">
  
-    <!-- contents go here -->
+    &lt;!-- contents go here --&gt;
  
  </nex:nexml>
 
@@ -585,12 +585,12 @@ For instance, for characters of the "dna" type, "dnaCells" is the more verbose r
 
 For categorical data (e.g. '''xsi:type="nex:StandardCells"'''), the '''matrix''' element must be preceded by a '''format''' element that specifies the allowed states per character. An example is shown below:
 
- <!-- nested inside /nexml/characters element -->
+ &lt;!-- nested inside /nexml/characters element --&gt;
  <format>
-   <!-- The first elements inside a format element are state set definitions.
+   &lt;!-- The first elements inside a format element are state set definitions.
       In this example, there is a set of six states, each tagged with an id. 
       The symbol attribute is a shorthand token.
-   -->
+   --&gt;
     <states id="states1">
        <state id="s1" symbol="1"/>
        <state id="s2" symbol="2"/>
@@ -605,24 +605,24 @@ For categorical data (e.g. '''xsi:type="nex:StandardCells"'''), the '''matrix'''
           <mapping state="s4"/>
        </uncertain_state_set>
     </states>
-    <!-- The matrix in this example contains two columns, both referring 
+    &lt;!-- The matrix in this example contains two columns, both referring 
     to the same stateset - and so cells in both columns can occupy one of 
-    six states. -->
+    six states. --&gt;
     <char states="states1" id="c1"/>
     <char states="states1" id="c2"/>
  </format>
- <!-- row elements follow -->
+ &lt;!-- row elements follow --&gt;
 
 In this case, then, the matrix holds two six-state characters. State '''s5''' functions as an ambiguity code, a state that intersects two other states ('''s1''' and '''s2'''). Because the element is called '''polymorphic_state_set''', the mapping to the two other states indicates true polymorphism (i.e. both states are observed in a population). State '''s6''' is uncertain. In practice, "polymorphism" can be read as "AND", and "uncertain" as "OR". The elements '''states''', '''polymorphic_state_set''', '''uncertain_state_set''', '''state''' and '''char''' can all be semantically annotated to provide a facility that is loosely analogous to - but more powerful than - the NEXUS tokens CHARSTATELABELS and CHARLABELS, respectively.
 
 Following the format element, the '''matrix''' element collects subsequent '''row''' elements that contain the mappings between the defined states and the actual observations. For example: <br />
 
- <!-- nested inside /nexml/characters, which is preceded by an otus element -->
- <!-- matrix is preceded by a format element at the same nesting level -->
+ &lt;!-- nested inside /nexml/characters, which is preceded by an otus element --&gt;
+ &lt;!-- matrix is preceded by a format element at the same nesting level --&gt;
  <matrix>
     <row id="r1" otu="t1">
-       <!-- Each cell must contain a reference to the column it belongs to, 
-           and to a state allowed within that column. -->
+       &lt;!-- Each cell must contain a reference to the column it belongs to, 
+           and to a state allowed within that column. --&gt;
        <cell char="c1" state="s2"/>
        <cell char="c2" state="s2"/>
     </row>
@@ -630,7 +630,7 @@ Following the format element, the '''matrix''' element collects subsequent '''ro
 
 This structure means that the entity defined by OTU '''t1''' has state '''s2''' (symbol 2) for both characters. Cell elements within different row elements are homologous if they have the same value for the char attribute. DNA, RNA, protein and restriction data can be described in a similar, verbose way, with the "symbol" attribute's value being an IUPAC nucleotide symbol, an IUPAC amino acid symbol or a Boolean (0/1), respectively. In a compact representation, the same STANDARD information is marked up like this: <br />
 
- <!-- nested inside /nexml/characters/matrix, preceded by an otus element -->
+ &lt;!-- nested inside /nexml/characters/matrix, preceded by an otus element --&gt;
  <row id="r2" otu="t2">
     <seq>2 2</seq>
  </row>
@@ -641,15 +641,15 @@ Notice how the symbols are space-separated (this is because STANDARD states aren
 
 By analogy to the state set specification for standard categorical data, the other categorical data types currently implemented in NeXML also have a '''format''' element populated with '''states''' element within which are enumerated all possible states for the respective data types. For DNA, RNA and Protein these are the single character symbols for the fundamental states (nucleotides or amino acids) and the ambiguity codes that map onto them as '''uncertain_state_set''' elements. For restriction site data these are only the fundamental states for 1 or 0 (presence or absence of a restriction site, no uncertainty). These state sets are then linked up with the character columns they apply to just like in standard categorical data. In its most compact form, a DNA sequence alignment as expressed in a '''characters''' element would look something like this: <br />
 
- <!-- nested inside /nexml, preceded by an otus element -->
+ &lt;!-- nested inside /nexml, preceded by an otus element --&gt;
  <characters otus="tax1" id="m1" xsi:type="nex:DnaSeqs">
     <format>
-       <!-- 
+       &lt;!-- 
        state symbols as per the IUPAC codes, i.e. upper-case single-character letters; 
        ambiguity letters are "uncertain_state_set" referencing the unambiguous states; 
        gaps have symbol '-' and are an uncertain_state_set referencing none'; 
        missing states have symbol '?' and are an uncertain_state_set referencing all (including gaps)
-       -->
+       --&gt;
     </format>
  <matrix aligned="1">
     <row id="r1" otu="t1"><seq>AACATATCTC</seq> </row>
@@ -670,8 +670,8 @@ For continuous data, the '''format''' element defines the characters (i.e. '''ch
 
 Due to their nesting, tree descriptions as nested elements (as suggested in Felsenstein's book ''Inferring Phylogenies'') can pose special problems for xml parsers: a parser can only hand off an element once all its children have been processed and stored in memory. Large trees described using nested elements can therefore develop huge memory requirements. Instead, NeXML describes trees as node and edge tables instead, following the syntax for GraphML. This also allows a similar syntax both for trees and networks, where nested elements cannot. Trees or networks in a NeXML file are nested within a '''trees''' tag. A NeXML file can contain zero or more '''trees''' elements containing one or more phylogenetic tree or network inside it. '''trees''' are linked to an '''otus''' with the compulsory '''otus''' attribute. '''trees''' must be '''id''' tagged and may have an optional '''label'''. See the example below: 
  <trees otus="tax1" id="Trees" label="TreesBlockFromXML">
-    <!-- followed by definition of one or more trees 
-    or networks (as in the later examples) -->
+    &lt;!-- followed by definition of one or more trees 
+    or networks (as in the later examples) --&gt;
  </trees> 
 
 === A phylogeny: tree ===
@@ -688,11 +688,11 @@ Edges are defined with the '''edge''' tag, which must have an '''id'''. An '''ed
 
 The concrete subclasses '''IntTree''' and '''FloatTree''' describe a tree shape following GraphML syntax. The classes differ in that the optional length attribute is either an integer or a IEEE 754-1985 compliant floating point number. Below is an example: 
 
- <!-- nested inside /nexml/trees, preceded by an otus element -->
- <!-- A tree with float edges. -->
+ &lt;!-- nested inside /nexml/trees, preceded by an otus element --&gt;
+ &lt;!-- A tree with float edges. --&gt;
  <tree id="tree1" xsi:type="nex:FloatTree" label="tree1">
-    <node id="n1" label="n1" root="true"/>  <!-- this is the root node -->
-    <node id="n2" label="n2" otu="t1"/>  <!-- this is probably a tip -->
+    <node id="n1" label="n1" root="true"/>  &lt;!-- this is the root node --&gt;
+    <node id="n2" label="n2" otu="t1"/>  &lt;!-- this is probably a tip --&gt;
     <node id="n3" label="n3"/>
     <node id="n4" label="n4"/>
     <node id="n5" label="n5" otu="t3"/>
@@ -700,8 +700,8 @@ The concrete subclasses '''IntTree''' and '''FloatTree''' describe a tree shape 
     <node id="n7" label="n7"/>
     <node id="n8" label="n8" otu="t5"/>
     <node id="n9" label="n9" otu="t4"/>
-    <!-- optional root edge, for coalescent trees.
-       note: only has target  -->
+    &lt;!-- optional root edge, for coalescent trees.
+       note: only has target  --&gt;
     <rootedge target="n1" id="re1" length="0.34765" />
     <edge source="n1" target="n3" id="e1" length="0.34534"/>
     <edge source="n1" target="n2" id="e2" length="0.4353"/>
