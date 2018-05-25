@@ -187,18 +187,33 @@ Below we give examples in Perl and Python. However, NeXML APIs are available in 
 
 === Setting up Perl language tools ===
 Bio::Phylo, a programming library in Perl, available from CPAN, may be installed using the following command:
- sudo perl -MCPAN -e 'install Bio::Phylo'
+
+```bash
+sudo perl -MCPAN -e 'install Bio::Phylo'
+```
+
 BioPerl, a programming library in Perl, available from CPAN, may be installed using the following command:
- sudo perl -MCPAN -e 'install Bundle::Bio'
+
+```bash
+sudo perl -MCPAN -e 'install Bundle::Bio'
+```
 
 For more information on these packages, see the [[NeXML-Manual#wiki-Guide_to_Resources|resources section]] above.  BioPerl installation can be a major hurdle.  Developers who have not used it before are advised to have patience or to find help from someone more experienced. 
 
 === Setting up Python language tools ===
 
 If you have Python installed, DendroPy (see the [[NeXML-Manual#wiki-Guide_to_Resources|resources section]] above) may be installed using pip with the command
- sudo pip install dendropy
+
+```bash
+sudo pip install dendropy
+```
+
 or using setuptools with the command
- sudo easy_install -U dendropy
+
+```bash
+sudo easy_install -U dendropy
+```
+
 The DendroPy package has extensive, well written online documentation, with examples (see the [[NeXML-Manual#wiki-Guide_to_Resources|resources section]], above).
 
 == Getting phylogeny data into NeXML ==
