@@ -783,7 +783,7 @@ The concrete subclasses '''IntTree''' and '''FloatTree''' describe a tree shape 
 </tree>
 ```
 
-This is an XML representation of the Newick string '''(((t4,t5)n7,(t2,t3)n4)n3,t1) n1;'''. In this Newick representation, the root is principally identified by having in-degree of zero or one, i.e. no edge element exists with a target attribute that references that node, but a '''rootedge''' element may exist to indicate a time span leading up to the root (principally for coalescent trees). An additional '''root''' attribute is used to indicate that this tree is in fact considered truly rooted. This attribute may be used on multiple nodes, to indicate multiple rootings. Tips are identified by there being no '''edge''' elements with '''source''' attributes that reference them. To add additional objects to nodes or edges, such as bootstrap values, a semantic annotation (see below) is used.
+This is an XML representation of the Newick string <code>(((t4,t5)n7,(t2,t3)n4)n3,t1) n1;</code>. In this Newick representation, the root is principally identified by having in-degree of zero or one, i.e. no edge element exists with a target attribute that references that node, but a '''rootedge''' element may exist to indicate a time span leading up to the root (principally for coalescent trees). An additional '''root''' attribute is used to indicate that this tree is in fact considered truly rooted. This attribute may be used on multiple nodes, to indicate multiple rootings. Tips are identified by there being no '''edge''' elements with '''source''' attributes that reference them. To add additional objects to nodes or edges, such as bootstrap values, a semantic annotation (see below) is used.
 
 === Cyclical graph: network ===
 
@@ -814,7 +814,7 @@ The NEXUS standard does not specify syntax for defining reticulate evolution (th
 </network>
 ```
 
-In Extended Newick, this would be `(((n5,n6#1)n4,(n6#1,n8,n9)n7)n3,n2) n1;`.
+In Extended Newick, this would be <code>(((n5,n6#1)n4,(n6#1,n8,n9)n7)n3,n2) n1;</code>.
 
 == Sets of things: set ==
 
