@@ -626,7 +626,7 @@ In its simplest form, a '''otus''' element looks something like this: <br />
 </otus>
 ```
 
-That is, the '''otus''' element (and its contained '''otu''' elements) require an '''id''' attribute that is unique at the file level. In addition, these elements can have an optional '''label''' attribute that defines a human readable name for the element, and can contain semantic annotations. '''otu''' can have an optional '''class''' attribute that designates what class (i.e. set) an OTU belongs to. Classes are defined with the '''class''' tag (see the section on Sets). The value of the '''class''' attribute of an OTU should be the '''id''' of the defined class.
+That is, the '''otus''' element (and its contained '''otu''' elements) require an '''id''' attribute that is unique at the file level. In addition, these elements can have an optional '''label''' attribute that defines a human readable name for the element, and can contain semantic annotations. '''otu''' can have an optional '''class''' attribute that designates what class (i.e. set) an OTU (operational taxonomic unit) belongs to. Classes are defined with the '''class''' tag (see the section on Sets). The value of the '''class''' attribute of an OTU should be the '''id''' of the defined class.
 
 == Comparative data of various types: characters ==
 
@@ -814,9 +814,11 @@ The NEXUS standard does not specify syntax for defining reticulate evolution (th
 </network>
 ```
 
+In Extended Newick, this would be `(((n5,n6#1)n4,(n6#1,n8,n9)n7)n3,n2) n1;`.
+
 == Sets of things: set ==
 
-NEXUS files can define sets of various things. In NeXML this is implemented using '''set''' elements with attributes (named after the set member types) that reference the id attributes of the set members. This is most easily demonstrated with an example: <br />
+NEXUS files can define sets of various things. In NeXML this is implemented using '''set''' elements with attributes (named after the set member types) that reference the id attributes of the set members. This is most easily demonstrated with an example:
 
 ```xml
 <!-- nested inside /nexml -->
